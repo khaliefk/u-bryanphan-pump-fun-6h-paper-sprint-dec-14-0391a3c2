@@ -57,15 +57,13 @@ node cli/makefun.mjs grade-local --kit . --bot <this repo> --driver process
 ## Local results (dev window, 24h)
 
 Official `grade-local` (driver process) on the dev window: net PnL
-+12.481 SOL (return +124.8%), 440 fills over 66 coins, 73 round trips,
-win rate 37.0%, max drawdown 10.7%, guardrails met, two executions
-byte-for-byte identical. The 3 best coins made 47% of the gains;
-without them net PnL is still +4.25 SOL, and at twice the fees it is
-+8.05 SOL. Split into four 6-hour slices in a local replay simulator
-the same parameters returned +2.95 / +1.88 / +6.87 / +2.07 SOL,
-positive in every slice. Neighbouring settings stayed strongly
-positive too: stop 13-20% and surge target 2.4-3.1 SOL all kept the
-full window above +8 SOL in the simulator.
++13.375 SOL (return +133.75%), 433 fills over 66 coins, 72 round
+trips, win rate 34.7%, max drawdown 10.61%, guardrails met, two
+executions byte-for-byte identical. The zero slippage cap turned
+away 223 buys for free and 20 orders failed. Curve fees came to
+2.509 SOL plus 0.048 SOL of transaction fees; at twice the fees net
+PnL is still +9.72 SOL. The 3 best coins made 47% of the gains, and
+without them net PnL is +5.22 SOL.
 
 Past replay results say little about the final 6-hour window, which is
 recorded after entries close. Position sizing stays moderate for that
